@@ -1,0 +1,14 @@
+iconst 0
+iconst 1
+pop
+
+pop
+
+iconst 0
+istore 1
+
+iload 1
+iload 1
+iload 1
+
+iload 0
